@@ -1,0 +1,73 @@
+{
+  "semester": "Spring 2027",
+  "time_slots": {
+    "first_week": {
+      "1": "9:00 - 10:15",
+      "2": "12:00 - 1:15",
+      "3": "2:30 - 3:45",
+      "4": "4:00 - 5:15"
+    },
+    "offline": {
+      "1": "09:00 - 11:00",
+      "2": "11:10 - 1:10",
+      "3": "2:30 - 4:30",
+      "4": "4:40 - 6:40"
+    },
+    "online": {
+      "1": "08:15 - 09:45",
+      "2": "10:00 - 11:30",
+      "3": "11:45 - 13:15",
+      "4": "14:30 - 16:00"
+    }
+  },
+  "calendar": [
+    {
+      "date": "2027-01-08",
+      "day": "FRI",
+      "label": "Class 1 (First Day)",
+      "mode": "offline",
+      "slot_type": "first_week",
+      "remarks": "Orientation: 10:30-11:50 (Room 202)"
+    },
+    {
+      "date": "2027-01-15",
+      "day": "FRI",
+      "label": "Regular Class 2",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": ""
+    },
+    {
+      "date": "2027-01-23",
+      "day": "SAT",
+      "label": "Regular Class 4 (Online)",
+      "mode": "online",
+      "slot_type": "online",
+      "remarks": ""
+    },
+    {
+      "date": "2027-01-29",
+      "day": "FRI",
+      "label": "Regular Class 5",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 01 (Slot ODD)"
+    }
+  ],
+  "teachers": {
+    "JKD": { "name": "Prof. Dr. Jugal Krishna Das", "office_hour": "11:10 - 1:10" },
+    "MZR": { "name": "Prof. Dr. Mohammad Zahidur Rahman", "office_hour": "11:10 - 1:10" },
+    "EI": { "name": "Prof. Dr. Md. Ezharul Islam", "office_hour": "11:10 - 1:10" }
+  },
+  "courses": {
+    "PMSCS 674": "Switching and Routing Technology",
+    "PMSCS 660": "Software Project Management and Quality Assurance",
+    "PMSCS 622P": "Programming Languages"
+  },
+  "routine": [
+    { "room": "CSE 101", "slot": "1", "course": "PMSCS 674", "teacher": "JKD" },
+    { "room": "CSE 101", "slot": "2", "course": "PMSCS 679", "teacher": "II" },
+    { "room": "CSE 102", "slot": "1", "course": "PMSCS 660", "teacher": "MZR" },
+    { "room": "CSE 203", "slot": "1", "course": "PMSCS 622P", "teacher": "EI" }
+  ]
+}
