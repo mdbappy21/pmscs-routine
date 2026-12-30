@@ -24,23 +24,31 @@
     {
       "date": "2027-01-08",
       "day": "FRI",
-      "label": "Class 1 (First Day)",
+      "label": "First day of classes - 1",
       "mode": "offline",
       "slot_type": "first_week",
-      "remarks": "Orientation: 10:30-11:50 (Room 202)"
+      "remarks": "Orientation: 10:30-11:50 (Room 202); Award Ceremony; Add/Drop & Retake Reg Week; Publish Fall 2026 Exam Results"
     },
     {
       "date": "2027-01-15",
       "day": "FRI",
-      "label": "Regular Class 2",
+      "label": "Regular class - 2",
       "mode": "offline",
       "slot_type": "offline",
-      "remarks": ""
+      "remarks": "Assign project supervisor for Spring 2027 Intake"
+    },
+    {
+      "date": "2027-01-22",
+      "day": "FRI",
+      "label": "Regular class - 3",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Retake Examination week"
     },
     {
       "date": "2027-01-23",
       "day": "SAT",
-      "label": "Regular Class 4 (Online)",
+      "label": "Regular class - 4 (Online)",
       "mode": "online",
       "slot_type": "online",
       "remarks": ""
@@ -48,26 +56,235 @@
     {
       "date": "2027-01-29",
       "day": "FRI",
-      "label": "Regular Class 5",
+      "label": "Regular class - 5",
       "mode": "offline",
       "slot_type": "offline",
-      "remarks": "CT 01 (Slot ODD)"
+      "remarks": "CT 01 (Slot ODD); Retake Examination week"
+    },
+    {
+      "date": "2027-02-05",
+      "day": "FRI",
+      "label": "Regular class - 6",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 01 (Slot EVEN); Last payment day (except Spring 2027 Intake)"
+    },
+    {
+      "date": "2027-02-12",
+      "day": "FRI",
+      "label": "Regular class - 7",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 01 Result (LD)"
+    },
+    {
+      "date": "2027-02-13",
+      "day": "SAT",
+      "label": "Final Defense & Farewell (Spring 2026 Intake)",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Defense: 9AM ~ 5PM; Farewell: 12:30PM ~"
+    },
+    {
+      "date": "2027-02-19",
+      "day": "FRI",
+      "label": "Regular class - 8",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 02 (Slot ODD); Last payment day for Spring 2027 Intake"
+    },
+    {
+      "date": "2027-02-26",
+      "day": "FRI",
+      "label": "Pre-defense (Summer 2026 Intake)",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Pre-Defense: 9AM ~ 5PM"
+    },
+    {
+      "date": "2027-02-27",
+      "day": "SAT",
+      "label": "Regular class - 9 (Online)",
+      "mode": "online",
+      "slot_type": "online",
+      "remarks": "Summer 2027 Admission Application opens"
+    },
+    {
+      "date": "2027-03-19",
+      "day": "FRI",
+      "label": "Regular class - 10",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 02 (Slot EVEN)"
+    },
+    {
+      "date": "2027-03-27",
+      "day": "SAT",
+      "label": "Regular class - 11 (Online)",
+      "mode": "online",
+      "slot_type": "online",
+      "remarks": "CT 02 Result (LD)"
+    },
+    {
+      "date": "2027-04-02",
+      "day": "FRI",
+      "label": "Regular class - 12",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 03 (Slot ODD)"
+    },
+    {
+      "date": "2027-04-09",
+      "day": "FRI",
+      "label": "Regular class - 13",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "CT 03 (Slot EVEN)"
+    },
+    {
+      "date": "2027-04-16",
+      "day": "FRI",
+      "label": "Semester Final Examination Week",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Semester Exam; CT 03 Result (LD) (Also 17 April SAT)"
+    },
+    {
+      "date": "2027-04-23",
+      "day": "FRI",
+      "label": "Semester Final Examination Week",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Semester Exam; Admission Test (Summer-2027): 3PM ~"
+    },
+    {
+      "date": "2027-04-30",
+      "day": "FRI",
+      "label": "Semester Final Examination Week",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Semester Exam"
+    },
+    {
+      "date": "2027-05-06",
+      "day": "THU",
+      "label": "Spring 2027 Result Publication",
+      "mode": "offline",
+      "slot_type": "offline",
+      "remarks": "Final exam result (LD); Summer 2027 Course Registration Week"
+    },
+    {
+      "date": "2027-05-07",
+      "day": "FRI",
+      "label": "Summer 2027: First day of classes",
+      "mode": "offline",
+      "slot_type": "first_week",
+      "remarks": "Summer 2027 starts"
     }
   ],
   "teachers": {
     "JKD": { "name": "Prof. Dr. Jugal Krishna Das", "office_hour": "11:10 - 1:10" },
     "MZR": { "name": "Prof. Dr. Mohammad Zahidur Rahman", "office_hour": "11:10 - 1:10" },
-    "EI": { "name": "Prof. Dr. Md. Ezharul Islam", "office_hour": "11:10 - 1:10" }
+    "II": { "name": "Prof. Dr. Imdadul Islam", "office_hour": "2:30 - 4:30" },
+    "LJR": { "name": "Prof. Dr. Liton Jude Rozario", "office_hour": "11:10 - 1:10" },
+    "GM": { "name": "Prof. Dr. Md. Golam Moazzam", "office_hour": "2:30 - 4:30" },
+    "HK": { "name": "Prof. Dr. Md. Humayun Kabir", "office_hour": "2:30 - 4:30" },
+    "AKA": { "name": "Prof. Dr. Md Abul Kalam Azad", "office_hour": "2:30 - 4:30" },
+    "ASMMR": { "name": "Prof. Dr. ASM M Rahaman", "office_hour": "2:30 - 4:30" },
+    "EI": { "name": "Prof. Dr. Md. Ezharul Islam", "office_hour": "11:10 - 1:10" },
+    "MA": { "name": "Prof. Dr. Morium Akter", "office_hour": "11:10 - 1:10" },
+    "MMA": { "name": "Dr. Md. Musfique Anwar", "office_hour": "11:10 - 1:10" },
+    "SB": { "name": "Sarnali Basak", "office_hour": "11:10 - 1:10" },
+    "SS": { "name": "Sabrina Sharmin", "office_hour": "11:10 - 1:10" },
+    "RJ": { "name": "Md. Rafsan Jani", "office_hour": "2:30 - 4:30" },
+    "MAI": { "name": "Mohammad Ashraful Islam", "office_hour": "2:30 - 4:30" },
+    "BA": { "name": "Bulbul Ahammad", "office_hour": "2:30 - 4:30" },
+    "NAR": { "name": "Nadia Afrin Ritu", "office_hour": "10:00 - 11:00" },
+    "SNK": { "name": "Samsun Nahar Khandakar", "office_hour": "3:30 - 4:30" },
+    "MB": { "name": "Md. Masum Bhuiyan", "office_hour": "2:30 - 4:30" }
   },
   "courses": {
-    "PMSCS 674": "Switching and Routing Technology",
+    "PMSCS 622P": "Programming Languages",
+    "PMSCS 623P": "Data Structures and Algorithms",
+    "PMSCS 624P": "Computer Architecture and Operating Systems",
+    "PMSCS 625P": "Data Communication and Computer Networks",
+    "PMSCS 626P": "Software Engineering and Database Systems",
+    "PMSCS 700": "Research Project (6.0 credit)",
+    "PMSCS 651": "Cloud Computing",
+    "PMSCS 652": "Software Design and Development",
+    "PMSCS 653": "Advanced Database Management Systems",
+    "PMSCS 654": "E-Commerce",
+    "PMSCS 656": "Artificial Intelligence and Expert Systems",
     "PMSCS 660": "Software Project Management and Quality Assurance",
-    "PMSCS 622P": "Programming Languages"
+    "PMSCS 663": "Digital Image Processing",
+    "PMSCS 664": "Computer Vision",
+    "PMSCS 665": "Medical Imaging",
+    "PMSCS 666": "Data Mining",
+    "PMSCS 670": "Software Testing",
+    "PMSCS 672": "Neuroinformatics",
+    "PMSCS 673": "Bioinformatics",
+    "PMSCS 674": "Switching and Routing Technology",
+    "PMSCS 675": "Network Security",
+    "PMSCS 677": "Artificial Neural Networks",
+    "PMSCS 679": "Computational Intelligence",
+    "PMSCS 682": "Digital Forensics",
+    "PMSCS 685": "Internet Technologies and Applications",
+    "PMSCS 686": "Introduction to Data Science",
+    "PMSCS 687": "Internet-of-Things and Sensor Networks",
+    "PMSCS 688": "Natural Language Processing",
+    "PMSCS 690": "Machine Learning",
+    "PMSCS 691": "Deep Learning",
+    "PMSCS 692": "Modern Cryptography",
+    "PMSCS 693": "Blockchain Technology And Its Applications",
+    "PMSCS 694": "Information Security"
   },
   "routine": [
     { "room": "CSE 101", "slot": "1", "course": "PMSCS 674", "teacher": "JKD" },
     { "room": "CSE 101", "slot": "2", "course": "PMSCS 679", "teacher": "II" },
+    { "room": "CSE 101", "slot": "3", "course": "PMSCS 624P", "teacher": "JKD" },
+    { "room": "CSE 101", "slot": "4", "course": "PMSCS 625P", "teacher": "II" },
+
     { "room": "CSE 102", "slot": "1", "course": "PMSCS 660", "teacher": "MZR" },
-    { "room": "CSE 203", "slot": "1", "course": "PMSCS 622P", "teacher": "EI" }
+    { "room": "CSE 102", "slot": "2", "course": "PMSCS 623P", "teacher": "GM" },
+    { "room": "CSE 102", "slot": "3", "course": "PMSCS 651", "teacher": "MZR" },
+    { "room": "CSE 102", "slot": "4", "course": "PMSCS 653", "teacher": "GM" },
+
+    { "room": "CSE 103", "slot": "1", "course": "PMSCS 663", "teacher": "LJR" },
+    { "room": "CSE 103", "slot": "2", "course": "PMSCS 666", "teacher": "HK" },
+    { "room": "CSE 103", "slot": "3", "course": "PMSCS 690", "teacher": "LJR" },
+    { "room": "CSE 103", "slot": "4", "course": "PMSCS 626P", "teacher": "HK" },
+
+    { "room": "CSE 201", "slot": "1", "course": "PMSCS 652", "teacher": "MMA" },
+    { "room": "CSE 201", "slot": "2", "course": "PMSCS 670", "teacher": "MAI" },
+    { "room": "CSE 201", "slot": "3", "course": "PMSCS 623P", "teacher": "MMA" },
+    { "room": "CSE 201", "slot": "4", "course": "PMSCS 691", "teacher": "BA" },
+
+    { "room": "CSE 202", "slot": "1", "course": "PMSCS 656", "teacher": "MA" },
+    { "room": "CSE 202", "slot": "2", "course": "PMSCS 693", "teacher": "AKA" },
+    { "room": "CSE 202", "slot": "3", "course": "PMSCS 675", "teacher": "MA" },
+    { "room": "CSE 202", "slot": "4", "course": "PMSCS 685", "teacher": "AKA" },
+
+    { "room": "CSE 203", "slot": "1", "course": "PMSCS 622P", "teacher": "EI" },
+    { "room": "CSE 203", "slot": "2", "course": "PMSCS 692", "teacher": "ASMMR" },
+    { "room": "CSE 203", "slot": "3", "course": "PMSCS 687", "teacher": "EI" },
+    { "room": "CSE 203", "slot": "4", "course": "PMSCS 682", "teacher": "ASMMR" },
+
+    { "room": "CSE 302", "slot": "1", "course": "PMSCS 672", "teacher": "SB" },
+    { "room": "CSE 302", "slot": "2", "course": "PMSCS 664", "teacher": "RJ" },
+    { "room": "CSE 302", "slot": "3", "course": "PMSCS 654", "teacher": "SS" },
+    { "room": "CSE 302", "slot": "4", "course": "PMSCS 694", "teacher": "RJ" },
+
+    { "room": "CSE 105", "slot": "1", "course": "PMSCS 665", "teacher": "SS" },
+    { "room": "CSE 105", "slot": "2", "course": "PMSCS 673", "teacher": "SNK" },
+    { "room": "CSE 105", "slot": "3", "course": "PMSCS 624P", "teacher": "SB" },
+    { "room": "CSE 105", "slot": "4", "course": "PMSCS 688", "teacher": "MAI" },
+
+    { "room": "CSE 205", "slot": "1", "course": "PMSCS 625P", "teacher": "NAR" },
+    { "room": "CSE 205", "slot": "2", "course": "PMSCS 686", "teacher": "BA" },
+    { "room": "CSE 205", "slot": "3", "course": "PMSCS 677", "teacher": "NAR" },
+    { "room": "CSE 205", "slot": "4", "course": "PMSCS 626P", "teacher": "SNK" },
+
+    { "room": "CSE 204", "slot": "2", "course": "PMSCS 622P", "teacher": "MB" },
+    { "room": "CSE 204", "slot": "4", "course": "PMSCS 656", "teacher": "MB" }
   ]
 }
